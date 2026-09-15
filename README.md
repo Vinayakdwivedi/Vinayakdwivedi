@@ -12,12 +12,12 @@
 
 <br/><br/>
 
-<!-- TYPEWRITER HEADER -->
-<!--
+ TYPEWRITER HEADER 
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=28&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=false&width=650&lines=Hey%2C+I'm+building+the+future+%F0%9F%9A%80;ML+%7C+IoT+%7C+Embedded+Systems;UAVs+%7C+Gesture+Tech+%7C+Edge+AI;From+Greater+Noida+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
 </a>
--->
+
 <h1>
   👋Hey, I am Vinayak
 </h1>
@@ -38,8 +38,6 @@
 name        : "Vinayak Dwivedi"
 location    : "Greater Noida, Uttar Pradesh 🇮🇳"
 focus       : ["Machine Learning", "IoT", "Embedded Systems", "UAV Engineering"]
-currently   : ["Building autonomous drones", "Designing gesture-based wearables"]
-learning    : ["Deep Learning", "ROS2", "Computer Vision", "FPGA"]
 philosophy  : "Build things that move — physically and digitally."
 ```
 
