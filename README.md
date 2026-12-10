@@ -30,9 +30,8 @@
 
 ```yaml
 name        : "Vinayak Dwivedi"
-location    : "Greater Noida, Uttar Pradesh 🇮🇳"
-focus       : "Computer Vision", "RL", "Embedded Systems",
-philosophy  : "Build things that move — physically and digitally."
+focus       : "Computer Vision", "Autonomous navigation", "Robot perception",
+philosophy  : "Build things that make better world"
 ```
 
 ---
