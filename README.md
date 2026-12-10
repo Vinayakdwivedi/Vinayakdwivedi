@@ -45,7 +45,7 @@ philosophy  : "Build things that make better world"
 
 **Microplastic Sensor** This paper presents a compact, low cost system incorporating impedance, programmable multispectral optical sensing and machine learning-augmented microscopy allowing rapid on-site microplastic quantification. Using YOLOv8 based deep learning, the system automatically identifies size of the detected polymer and estimates its type in the provided water samples.
 
-![Conference]([https://img.shields.io/badge/Micro_2026-Published-blueviolet?style=flat](https://ieeexplore.ieee.org/document/11469066))
+![Conference]([[https://img.shields.io/badge/Micro_2026-Published-blueviolet?style=flat](https://ieeexplore.ieee.org/document/11469066)](https://ieeexplore.ieee.org/document/11469066))
 
 
 ---
