@@ -15,7 +15,7 @@
  <!-- TYPEWRITER HEADER -->
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=28&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=false&width=650&lines=Hey%2C+I'm+Vinayak%F0%9F%9A%80;CV+%7C+perception+%7C+SLAM;UAVs+%7C+Gesture+Tech+%7C+Edge+AI;From+Greater+Noida+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=28&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=false&width=650&lines=Hey%2C+I'm+Vinayak%F0%9F%9A%80;CV+%7C+perception+%7C+SLAM;UAVs+%7C+Gesture+Tech+%7C+Edge+AI;+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
 </a>
 
 </div>
